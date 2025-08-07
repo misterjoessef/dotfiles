@@ -37,6 +37,7 @@
             pkgs.aerospace
             pkgs.awscli2
             pkgs.bun
+            pkgs.cloc
             pkgs.ffmpeg_7
             pkgs.iterm2
             pkgs.gh
@@ -54,7 +55,6 @@
             pkgs.python313
             pkgs.python312Packages.litellm
             pkgs.ripgrep
-            pkgs.stats
             pkgs.tmux
             pkgs.twine
             pkgs.uv
@@ -86,6 +86,7 @@
               "nvidia-geforce-now" # used for cloud gaming
               "obs"
               "spotify"
+              "stats"
               "steam"
               "unity-hub"
               "zoom"

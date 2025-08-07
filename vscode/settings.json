@@ -26,15 +26,10 @@
   "[python]": {
     "editor.defaultFormatter": "ms-python.black-formatter"
   },
-  "python.analysis.extraPaths": [
-    "backend"
-  ],
+  "python.analysis.extraPaths": ["backend"],
   "python.defaultInterpreterPath": "/Library/Frameworks/Python.framework/Versions/3.8/bin/python3",
   "python.formatting.provider": "black",
-  "python.formatting.autopep8Args": [
-    "--ignore",
-    "E402"
-  ],
+  "python.formatting.autopep8Args": ["--ignore", "E402"],
   "rapidapi.terminalLink.enabled": false,
   "explorer.compactFolders": false,
   "window.zoomLevel": -1,
@@ -54,5 +49,6 @@
   "typescript.updateImportsOnFileMove.enabled": "always",
   "amazonQ.suppressPrompts": {
     "codeWhispererConnectionExpired": true
-  }
+  },
+  "window.confirmBeforeClose": "always"
 }
