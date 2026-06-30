@@ -38,14 +38,16 @@
             pkgs.awscli2
             pkgs.bun
             pkgs.cloc
+            pkgs.cloudflared
             pkgs.ffmpeg_7
             pkgs.iterm2
             pkgs.gh
             pkgs.git-lfs
             pkgs.mkalias
             pkgs.neovim
+            pkgs.ngrok
             pkgs.notion-app
-            pkgs.nodejs_20
+            pkgs.nodejs_22
             #pkgs.oh-my-zsh
             pkgs.oh-my-posh
             pkgs.ollama
@@ -57,6 +59,10 @@
             pkgs.ripgrep
             pkgs.tmux
             pkgs.twine
+            pkgs.rustfmt
+            pkgs.rustc
+            pkgs.cargo
+            pkgs.rust-analyzer   # optional: editor LSP for neovim/VS Code
             pkgs.uv
             pkgs.yt-dlp
           ];
@@ -67,6 +73,7 @@
               "mas"
               "stripe-cli"
               "typescript"
+              "pulumi"
             ];
             casks = [
               "adobe-acrobat-pro"
@@ -83,7 +90,7 @@
               "github"
               "ollama"
               "miniconda" # used for comfy ui
-              "nvidia-geforce-now" # used for cloud gaming
+              #"nvidia-geforce-now" # used for cloud gaming
               "obs"
               "spotify"
               "stats"
@@ -93,7 +100,7 @@
             ];
             masApps = {
               "Capcut" = 1500855883;
-              "Messenger" = 1480068668;
+              #"Messenger" = 1480068668; #deprecated
               "MindNodeClassic" = 1289197285;
               "Slack" = 803453959;
               "Telegram" = 747648890;

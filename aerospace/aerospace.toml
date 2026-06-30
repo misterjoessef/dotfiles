@@ -220,20 +220,32 @@ automatically-unhide-macos-hidden-apps = false
     run = 'move-node-to-workspace A' # mnemonics A - Assistant
 
 [[on-window-detected]]
-    if.app-id = 'com.hnc.Discord'
-    run = 'move-node-to-workspace D' # mnemonics A - Discord
-
-[[on-window-detected]]
     if.app-id = 'com.microsoft.VSCode'
     run = 'move-node-to-workspace C' # mnemonics C - Code
+
+[[on-window-detected]]
+    if.app-id = 'com.hnc.Discord'
+    run = 'move-node-to-workspace D' # mnemonics D - Discord
 
 [[on-window-detected]]
     if.app-id = 'com.docker.docker'
     run = 'move-node-to-workspace D' # mnemonics D - Docker
 
 [[on-window-detected]]
+    if.app-id = 'com.electron.dockerdesktop'
+    run = 'move-node-to-workspace D' # mnemonics D - Docker App
+
+[[on-window-detected]]
     if.app-id = 'com.apple.finder'
-    run = 'move-node-to-workspace F' # mnemonics F - Finder
+    run = 'move-node-to-workspace D' # mnemonics D - Desktop (finder wont work f is disabled)
+
+[[on-window-detected]]
+    if.app-id = 'com.lemon.lvoverseas'
+    run = 'move-node-to-workspace E' # mnemonics E - Editing
+    
+[[on-window-detected]]
+    if.app-id = 'com.apple.Preview'
+    run = 'move-node-to-workspace I' # mnemonics I - Image
 
 [[on-window-detected]]
     if.app-id = 'com.github.GitHubClient'
@@ -252,6 +264,18 @@ automatically-unhide-macos-hidden-apps = false
     run = 'move-node-to-workspace M' # mnemonics M - Music
 
 [[on-window-detected]]
+    if.app-id = 'com.apple.Maps'
+    run = 'move-node-to-workspace M' # mnemonics M - Maps
+
+[[on-window-detected]]
+    if.app-id = 'com.apple.findmy'
+    run = 'move-node-to-workspace M' # mnemonics M - Find My
+
+[[on-window-detected]]
+    if.app-id = 'com.apple.mail'
+    run = 'move-node-to-workspace M' # mnemonics M - Mail
+
+[[on-window-detected]]
     if.app-id = 'com.apple.Notes'
     run = 'move-node-to-workspace N' # mnemonics N - Notes
 
@@ -266,6 +290,10 @@ automatically-unhide-macos-hidden-apps = false
 [[on-window-detected]]
     if.app-id = 'com.tinyspeck.slackmacgap'
     run = 'move-node-to-workspace S' # mnemonics S - Slack
+
+[[on-window-detected]]
+    if.app-id = 'com.apple.systempreferences'
+    run = 'move-node-to-workspace S' # mnemonics S - System Settings
 
 [[on-window-detected]]
     if.app-id = 'com.googlecode.iterm2'
@@ -284,3 +312,4 @@ automatically-unhide-macos-hidden-apps = false
     run = 'move-node-to-workspace 3' # mnemonics 3 - Gaming
 
 #osascript -e 'id of app "Terminal"'
+#osascript -e 'id of application "/System/Applications/FindMy.app"'
