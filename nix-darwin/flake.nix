@@ -69,6 +69,9 @@
 
           homebrew = {
             enable = true;
+            taps = [
+              "deskflow/tap"
+            ];
             brews = [
               "mas"
               "stripe-cli"
@@ -78,7 +81,8 @@
             casks = [
               "adobe-acrobat-pro"
               "blender"
-              "bridge" # used for epic games asset 
+              "bridge" # used for epic games asset
+              "deskflow/tap/deskflow" # keyboard/mouse sharing, fully-qualified so nix-darwin trusts it
               "rectangle"
               "visual-studio-code"
               "docker"
