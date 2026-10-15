@@ -55,7 +55,7 @@
             #pkgs.open-webui
             #pkgs.pyenv
             pkgs.python313
-            pkgs.python312Packages.litellm
+            pkgs.python313Packages.litellm
             pkgs.ripgrep
             pkgs.tmux
             pkgs.twine
