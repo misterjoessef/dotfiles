@@ -69,6 +69,11 @@
 
           homebrew = {
             enable = true;
+            # onActivation.autoUpdate / onActivation.upgrade are deliberately left off:
+            # - autoUpdate: Homebrew's auto-update inside activation makes brew bundle lose track of `mas`
+            #   ("Unable to install <app>. mas installation failed."), failing the rebuild.
+            # - upgrade: makes brew bundle call `mas upgrade`, which needs root in mas 7+.
+            # Brews/casks are updated + upgraded by update-nix.sh instead (`brew upgrade` auto-updates first).
             taps = [
               "deskflow/tap"
             ];
@@ -128,7 +133,13 @@
             mkdir -p "$app_target"
             ${pkgs.rsync}/bin/rsync --archive --checksum --chmod=-w --copy-unsafe-links --delete "$apps_source/" "$app_target"
             echo "Updating Mac App Store apps..."
-            /opt/homebrew/bin/mas upgrade
+            # mas 7+ run as root needs SUDO_UID/SUDO_GID to know which user's App Store to use, and
+            # darwin-rebuild's root activation doesn't pass them through ("Failed to get sudo uid").
+            # Non-fatal so an App Store hiccup can't abort the rest of the rebuild.
+            SUDO_UID=$(/usr/bin/id -u ${config.system.primaryUser}) \
+            SUDO_GID=$(/usr/bin/id -g ${config.system.primaryUser}) \
+              /opt/homebrew/bin/mas upgrade \
+              || echo "warning: mas upgrade failed, continuing rebuild" >&2
           '';
 
           #configuring system defaults
