@@ -220,6 +220,10 @@ automatically-unhide-macos-hidden-apps = false
     run = 'move-node-to-workspace A' # mnemonics A - Assistant
 
 [[on-window-detected]]
+    if.app-id = 'org.blenderfoundation.blender'
+    run = 'move-node-to-workspace B' # mnemonics B - Code
+
+[[on-window-detected]]
     if.app-id = 'com.microsoft.VSCode'
     run = 'move-node-to-workspace C' # mnemonics C - Code
 
