@@ -228,6 +228,10 @@ automatically-unhide-macos-hidden-apps = false
     run = 'move-node-to-workspace C' # mnemonics C - Code
 
 [[on-window-detected]]
+    if.app-id = 'org.deskflow.deskflow'
+    run = 'move-node-to-workspace D' # mnemonics D - DeskFlow
+
+[[on-window-detected]]
     if.app-id = 'com.hnc.Discord'
     run = 'move-node-to-workspace D' # mnemonics D - Discord
 
@@ -242,6 +246,10 @@ automatically-unhide-macos-hidden-apps = false
 [[on-window-detected]]
     if.app-id = 'com.apple.finder'
     run = 'move-node-to-workspace D' # mnemonics D - Desktop (finder wont work f is disabled)
+
+[[on-window-detected]]
+    if.app-id = 'com.epicgames.eglv2'
+    run = 'move-node-to-workspace E' # mnemonics E - Epic Games Launcher
 
 [[on-window-detected]]
     if.app-id = 'com.lemon.lvoverseas'
@@ -306,6 +314,14 @@ automatically-unhide-macos-hidden-apps = false
 [[on-window-detected]]
     if.app-id = 'com.apple.Terminal'
     run = 'move-node-to-workspace T' # mnemonics T - Terminal
+
+[[on-window-detected]]
+    if.app-id = 'com.epicgames.UnrealEditor'
+    run = 'move-node-to-workspace U' # mnemonics U - Unreal Editor
+
+[[on-window-detected]]
+    if.app-id = 'com.apple.QuickTimePlayerX'
+    run = 'move-node-to-workspace V' # mnemonics V - Video
 
 [[on-window-detected]]
     if.app-id = 'com.google.Chrome'
