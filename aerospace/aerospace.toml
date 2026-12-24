@@ -220,6 +220,10 @@ automatically-unhide-macos-hidden-apps = false
     run = 'move-node-to-workspace A' # mnemonics A - Assistant
 
 [[on-window-detected]]
+    if.app-id = 'com.google.android.studio'
+    run = 'move-node-to-workspace A' # mnemonics A - Android Studio
+
+[[on-window-detected]]
     if.app-id = 'org.blenderfoundation.blender'
     run = 'move-node-to-workspace B' # mnemonics B - Code
 
@@ -334,6 +338,10 @@ automatically-unhide-macos-hidden-apps = false
 [[on-window-detected]]
     if.app-id = 'com.google.Chrome'
     run = 'move-node-to-workspace W' # mnemonics W - Web browser
+
+[[on-window-detected]]
+    if.app-id = 'com.apple.dt.Xcode'
+    run = 'move-node-to-workspace X' # mnemonics X - Xcode
 
 [[on-window-detected]]
     if.app-id = 'com.nvidia.gfnpc.mall'
