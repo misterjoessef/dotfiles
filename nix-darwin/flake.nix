@@ -78,26 +78,29 @@
               "deskflow/tap"
             ];
             brews = [
+              "cocoapods" # iOS libraries for mltask-mobile
               "mas"
               "stripe-cli"
               "typescript"
               "pulumi"
             ];
             casks = [
+              "android-studio" # Android emulator for mltask-mobile
+              "zulu@17" # Java 17, builds the Android app
               "adobe-acrobat-pro"
               "blender"
               "bridge" # used for epic games asset
               "deskflow/tap/deskflow" # keyboard/mouse sharing, fully-qualified so nix-darwin trusts it
               "rectangle"
               "visual-studio-code"
-              "docker"
+              "docker-desktop"
               "google-chrome"
               "discord"
               "epic-games"
               "protonvpn"
               "raycast"
               "github"
-              "ollama"
+              "ollama-app"
               "miniconda" # used for comfy ui
               #"nvidia-geforce-now" # used for cloud gaming
               "obs"
