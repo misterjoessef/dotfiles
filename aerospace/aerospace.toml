@@ -316,6 +316,14 @@ automatically-unhide-macos-hidden-apps = false
     run = 'move-node-to-workspace T' # mnemonics T - Terminal
 
 [[on-window-detected]]
+    if.app-id = 'com.unity3d.UnityEditor5.x'
+    run = 'move-node-to-workspace U' # mnemonics U - Unity Editor
+
+[[on-window-detected]]
+    if.app-id = 'com.unity3d.unityhub'
+    run = 'move-node-to-workspace U' # mnemonics U - Unity Hub
+
+[[on-window-detected]]
     if.app-id = 'com.epicgames.UnrealEditor'
     run = 'move-node-to-workspace U' # mnemonics U - Unreal Editor
 
