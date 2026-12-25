@@ -312,6 +312,14 @@ automatically-unhide-macos-hidden-apps = false
     run = 'move-node-to-workspace S' # mnemonics S - System Settings
 
 [[on-window-detected]]
+    if.app-id = 'com.apple.dt.Devices'
+    run = 'move-node-to-workspace S' # mnemonics S - Simulator (iOS, Device Hub replaced Simulator.app)
+
+[[on-window-detected]]
+    if.app-name-regex-substring = 'qemu-system' # the Android emulator has no bundle id
+    run = 'move-node-to-workspace S' # mnemonics S - Simulator (Android Emulator)
+
+[[on-window-detected]]
     if.app-id = 'com.googlecode.iterm2'
     run = 'move-node-to-workspace T' # mnemonics T - Terminal
 
