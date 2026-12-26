@@ -212,7 +212,7 @@ automatically-unhide-macos-hidden-apps = false
     shift-down = ['volume set 0', 'mode main']
 
 [[on-window-detected]]
-    if.app-id = 'com.openai.chat'
+    if.app-id = 'com.openai.codex'
     run = 'move-node-to-workspace A' # mnemonics A - Assistant
 
 [[on-window-detected]]
@@ -230,6 +230,10 @@ automatically-unhide-macos-hidden-apps = false
 [[on-window-detected]]
     if.app-id = 'com.microsoft.VSCode'
     run = 'move-node-to-workspace C' # mnemonics C - Code
+
+[[on-window-detected]]
+    if.app-id = 'com.apple.iCal'
+    run = 'move-node-to-workspace C' # mnemonics C - Calendar
 
 [[on-window-detected]]
     if.app-id = 'org.deskflow.deskflow'
@@ -292,6 +296,14 @@ automatically-unhide-macos-hidden-apps = false
     run = 'move-node-to-workspace M' # mnemonics M - Mail
 
 [[on-window-detected]]
+    if.app-id = 'com.apple.MobileSMS'
+    run = 'move-node-to-workspace M' # mnemonics M - Messages
+
+[[on-window-detected]]
+    if.app-id = 'ru.keepcoder.Telegram'
+    run = 'move-node-to-workspace M' # mnemonics M - Messaging (Telegram)
+
+[[on-window-detected]]
     if.app-id = 'com.apple.Notes'
     run = 'move-node-to-workspace N' # mnemonics N - Notes
 
@@ -302,6 +314,10 @@ automatically-unhide-macos-hidden-apps = false
 [[on-window-detected]]
     if.app-id = 'notion.id'
     run = 'move-node-to-workspace N' # mnemonics N - Notion
+
+[[on-window-detected]]
+    if.app-id = 'com.obsproject.obs-studio'
+    run = 'move-node-to-workspace O' # mnemonics O - OBS
 
 [[on-window-detected]]
     if.app-id = 'com.tinyspeck.slackmacgap'
@@ -318,6 +334,14 @@ automatically-unhide-macos-hidden-apps = false
 [[on-window-detected]]
     if.app-name-regex-substring = 'qemu-system' # the Android emulator has no bundle id
     run = 'move-node-to-workspace S' # mnemonics S - Simulator (Android Emulator)
+
+[[on-window-detected]]
+    if.app-id = 'com.valvesoftware.steam'
+    run = 'move-node-to-workspace S' # mnemonics S - Steam
+
+[[on-window-detected]]
+    if.app-id = 'com.valvesoftware.steam.helper'
+    run = 'move-node-to-workspace S' # mnemonics S - Steam (client windows)
 
 [[on-window-detected]]
     if.app-id = 'com.googlecode.iterm2'
@@ -348,8 +372,16 @@ automatically-unhide-macos-hidden-apps = false
     run = 'move-node-to-workspace W' # mnemonics W - Web browser
 
 [[on-window-detected]]
+    if.app-id = 'com.apple.Safari'
+    run = 'move-node-to-workspace W' # mnemonics W - Web browser (Safari)
+
+[[on-window-detected]]
     if.app-id = 'com.apple.dt.Xcode'
     run = 'move-node-to-workspace X' # mnemonics X - Xcode
+
+[[on-window-detected]]
+    if.app-id = 'us.zoom.xos'
+    run = 'move-node-to-workspace Z' # mnemonics Z - Zoom
 
 [[on-window-detected]]
     if.app-id = 'com.nvidia.gfnpc.mall'
