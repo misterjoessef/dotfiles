@@ -43,6 +43,7 @@
             pkgs.iterm2
             pkgs.gh
             pkgs.git-lfs
+            pkgs.glow
             pkgs.mkalias
             pkgs.neovim
             pkgs.ngrok
