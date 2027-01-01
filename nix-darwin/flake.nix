@@ -94,6 +94,8 @@
               "deskflow/tap/deskflow" # keyboard/mouse sharing, fully-qualified so nix-darwin trusts it
               "rectangle"
               "visual-studio-code"
+              "grok-build-app" # Cursor (X's AI code editor), the cask was renamed from "cursor"
+              "grok-build" # their CLI (grok, agent), same binary as https://x.ai/cli/unified/install.sh
               "docker-desktop"
               "google-chrome"
               "discord"
